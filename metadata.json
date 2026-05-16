@@ -1,0 +1,8 @@
+{
+  "name": "Sauti ya Mwananchi",
+  "description": "A civic participation chatbot for Kenya providing education, fact-checking, and station location assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
